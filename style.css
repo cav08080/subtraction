@@ -202,17 +202,20 @@ body {
 
 .sakuranbo-equation {
     font-size: 8rem;
-    width: 100%;
-    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: baseline;
     height: 1.25em;
     margin-bottom: 10px;
+    width: 100%;
+    position: relative;
 }
 
 /* 被減数を中央に配置するラッパー */
 .sakuranbo-minuend-wrapper {
     display: flex;
     justify-content: center;
-    width: 100%;
 }
 
 .sakuranbo-minuend {
@@ -221,13 +224,8 @@ body {
     text-align: center;
 }
 
-/* 演算子と減数を被減数の右側に配置 */
+/* 演算子と減数 */
 .sakuranbo-operator-part {
-    position: absolute;
-    top: 0;
-    left: 50%;
-    margin-left: 80px;
-    /* 被減数の幅の半分 + 間隔 */
     display: flex;
     align-items: baseline;
     gap: 20px;
@@ -280,12 +278,14 @@ body {
     transform: rotate(30deg);
 }
 
-/* Split numbers */
+/* Split numbers - 左にオフセットして被減数の下に中心を合わせる */
 .sakuranbo-split {
     display: flex;
     justify-content: center;
     gap: 120px;
     margin-top: 80px;
+    margin-right: 200px;
+    /* 数式の「-8=4」の分だけ左にずらす */
     font-size: 4.5rem;
     min-height: 1.25em;
     width: 100%;
@@ -388,14 +388,12 @@ body {
         font-size: 2.8rem;
         gap: 80px;
         margin-top: 60px;
+        margin-right: 120px;
+        /* モバイル用の左オフセット */
     }
 
     .sakuranbo-num {
         width: 1.8em;
-    }
-
-    .sakuranbo-operator-part {
-        margin-left: 50px;
     }
 
     .step-calc {
