@@ -202,14 +202,35 @@ body {
 
 .sakuranbo-equation {
     font-size: 8rem;
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    align-items: baseline;
-    height: 1.25em;
-    margin-bottom: 10px;
     width: 100%;
     position: relative;
+    height: 1.25em;
+    margin-bottom: 10px;
+}
+
+/* 被減数を中央に配置するラッパー */
+.sakuranbo-minuend-wrapper {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.sakuranbo-minuend {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+}
+
+/* 演算子と減数を被減数の右側に配置 */
+.sakuranbo-operator-part {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    margin-left: 80px;
+    /* 被減数の幅の半分 + 間隔 */
+    display: flex;
+    align-items: baseline;
+    gap: 20px;
 }
 
 .subtrahend-result-container {
@@ -227,13 +248,6 @@ body {
     gap: 20px;
     padding-left: 20px;
     white-space: nowrap;
-}
-
-.sakuranbo-minuend {
-    position: relative;
-    padding: 0 10px;
-    display: flex;
-    justify-content: center;
 }
 
 /* Cherry stem lines */
@@ -378,6 +392,10 @@ body {
 
     .sakuranbo-num {
         width: 1.8em;
+    }
+
+    .sakuranbo-operator-part {
+        margin-left: 50px;
     }
 
     .step-calc {

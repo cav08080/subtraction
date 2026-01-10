@@ -28,21 +28,27 @@
             <div class="sakuranbo-display">
                 <!-- 数式部分 -->
                 <div class="sakuranbo-equation">
-                    <div class="sakuranbo-minuend">
-                        <span id="exp-minuend-val"></span>
-                        <div id="exp-lines-val" class="sakuranbo-lines">
-                            <div class="sakuranbo-line-left"></div>
-                            <div class="sakuranbo-line-right"></div>
+                    <!-- 被減数（中央配置） -->
+                    <div class="sakuranbo-minuend-wrapper">
+                        <div class="sakuranbo-minuend">
+                            <span id="exp-minuend-val"></span>
+                            <div id="exp-lines-val" class="sakuranbo-lines">
+                                <div class="sakuranbo-line-left"></div>
+                                <div class="sakuranbo-line-right"></div>
+                            </div>
                         </div>
                     </div>
-                    <span class="exp-operator">-</span>
-                    <span class="subtrahend-result-container">
-                        <span id="exp-subtrahend-val"></span>
-                        <div class="result-part-abs">
-                            <span id="exp-equals-val" class="hidden-element">=</span>
-                            <span id="exp-answer-val" class="hidden-element"></span>
-                        </div>
-                    </span>
+                    <!-- 演算子と減数（右側に配置） -->
+                    <div class="sakuranbo-operator-part">
+                        <span class="exp-operator">-</span>
+                        <span class="subtrahend-result-container">
+                            <span id="exp-subtrahend-val"></span>
+                            <div class="result-part-abs">
+                                <span id="exp-equals-val" class="hidden-element">=</span>
+                                <span id="exp-answer-val" class="hidden-element"></span>
+                            </div>
+                        </span>
+                    </div>
                 </div>
 
                 <!-- 分解表示 -->
